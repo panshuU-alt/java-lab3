@@ -7,15 +7,14 @@ import java.util.List;
 import java.util.concurrent.ConcurrentLinkedQueue;
 
 /**
- * Журнал транзакций. Потокобезопасен: внутри используется
- * {@link ConcurrentLinkedQueue}, поэтому потоки могут писать в журнал одновременно.
- * Класс ничего не выводит на экран.
+ * Журнал транзакций
+ * Внутри используется{@link ConcurrentLinkedQueue}, поэтому потоки могут писать в журнал одновременно
  */
 public class TransactionLogger {
     private final ConcurrentLinkedQueue<Transaction> transactions = new ConcurrentLinkedQueue<>();
 
     /**
-     * Добавляет запись в журнал.
+     * Добавляет запись в журнал
      *
      * @param transaction транзакция
      */
